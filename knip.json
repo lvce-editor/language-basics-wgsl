@@ -1,9 +1,5 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
-  "entry": [
-    "scripts/build.js",
-    "scripts/build-static.js",
-    "src/tokenizeWgsl.js"
-  ],
+  "entry": ["scripts/build.js", "scripts/build-static.js", "src/tokenizeWgsl.js"],
   "project": ["scripts/**/*.js", "src/**/*.js"]
 }

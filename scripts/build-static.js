@@ -12,12 +12,5 @@ const { commitHash } = await exportStatic({
 
 await cp(
   path.join(root, 'languageConfiguration.json'),
-  path.join(
-    root,
-    'dist',
-    commitHash,
-    'extensions',
-    'builtin.language-basics-wgsl',
-    'languageConfiguration.json',
-  ),
+  path.join(root, 'dist', commitHash, 'extensions', 'builtin.language-basics-wgsl', 'languageConfiguration.json'),
 )
